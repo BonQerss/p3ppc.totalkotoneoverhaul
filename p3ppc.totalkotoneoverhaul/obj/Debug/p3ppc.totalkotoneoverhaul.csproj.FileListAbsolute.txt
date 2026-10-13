@@ -1,9 +1,3 @@
-C:\Github Repos\p3ppc.totalkotoneoverhaul\p3ppc.totalkotoneoverhaul\obj\Debug\p3ppc.totalkotoneoverhaul.csproj.AssemblyReference.cache
-C:\Github Repos\p3ppc.totalkotoneoverhaul\p3ppc.totalkotoneoverhaul\obj\Debug\p3ppc.totalkotoneoverhaul.GeneratedMSBuildEditorConfig.editorconfig
-C:\Github Repos\p3ppc.totalkotoneoverhaul\p3ppc.totalkotoneoverhaul\obj\Debug\p3ppc.totalkotoneoverhaul.AssemblyInfoInputs.cache
-C:\Github Repos\p3ppc.totalkotoneoverhaul\p3ppc.totalkotoneoverhaul\obj\Debug\p3ppc.totalkotoneoverhaul.AssemblyInfo.cs
-C:\Github Repos\p3ppc.totalkotoneoverhaul\p3ppc.totalkotoneoverhaul\obj\Debug\p3ppc.totalkotoneoverhaul.csproj.CoreCompileInputs.cache
-C:\Github Repos\p3ppc.totalkotoneoverhaul\p3ppc.totalkotoneoverhaul\obj\Debug\p3ppc.totalkotoneoverhaul.sourcelink.json
 C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\AOA\P5REssentials\CPK\umd0.cpk\battle\cutin\syoudaku\BOKO_SD_2.EPL
 C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\AOA\P5REssentials\CPK\umd0.cpk\battle\cutin\syoudaku\BOKO_SD_3.EPL
 C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\AOA\P5REssentials\CPK\umd0.cpk\battle\cutin\syoudaku\BOKO_SD_4.EPL
@@ -24,6 +18,31 @@ C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\Background\P5REs
 C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\Background\P5REssentials\CPK\umd0.cpk\tex2\battle\cutin\boko\koma2\2KOMA_A_1\001\boko_haigo_line.tm2
 C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\Background\P5REssentials\CPK\umd0.cpk\tex2\battle\cutin\boko\koma3\3KOMA_A_1\001\boko_haigo_line.dds
 C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\Background\P5REssentials\CPK\umd0.cpk\tex2\battle\cutin\boko\koma4\4KOMA_A_1\001\boko_haigo_line.dds
+C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\FusionSpells\P5REssentials\CPK\umd0.cpk\commu\card\c_card00.tmx
+C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\FusionSpells\P5REssentials\CPK\umd0.cpk\commu\card\c_card01.tmx
+C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\FusionSpells\P5REssentials\CPK\umd0.cpk\commu\card\c_card02.tmx
+C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\FusionSpells\P5REssentials\CPK\umd0.cpk\commu\card\c_card03.tmx
+C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\FusionSpells\P5REssentials\CPK\umd0.cpk\commu\card\c_card04.tmx
+C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\FusionSpells\P5REssentials\CPK\umd0.cpk\commu\card\c_card05.tmx
+C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\FusionSpells\P5REssentials\CPK\umd0.cpk\commu\card\c_card06.tmx
+C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\FusionSpells\P5REssentials\CPK\umd0.cpk\commu\card\c_card07.tmx
+C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\FusionSpells\P5REssentials\CPK\umd0.cpk\commu\card\c_card08.tmx
+C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\FusionSpells\P5REssentials\CPK\umd0.cpk\commu\card\c_card09.tmx
+C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\FusionSpells\P5REssentials\CPK\umd0.cpk\commu\card\c_card0a.tmx
+C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\FusionSpells\P5REssentials\CPK\umd0.cpk\commu\card\c_card0b.tmx
+C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\FusionSpells\P5REssentials\CPK\umd0.cpk\commu\card\c_card0c.tmx
+C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\FusionSpells\P5REssentials\CPK\umd0.cpk\commu\card\c_card0d.tmx
+C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\FusionSpells\P5REssentials\CPK\umd0.cpk\commu\card\c_card0e.tmx
+C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\FusionSpells\P5REssentials\CPK\umd0.cpk\commu\card\c_card0f.tmx
+C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\FusionSpells\P5REssentials\CPK\umd0.cpk\commu\card\c_card10.tmx
+C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\FusionSpells\P5REssentials\CPK\umd0.cpk\commu\card\c_card11.tmx
+C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\FusionSpells\P5REssentials\CPK\umd0.cpk\commu\card\c_card12.tmx
+C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\FusionSpells\P5REssentials\CPK\umd0.cpk\commu\card\c_card13.tmx
+C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\FusionSpells\P5REssentials\CPK\umd0.cpk\commu\card\c_card14.tmx
+C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\FusionSpells\P5REssentials\CPK\umd0.cpk\commu\card\c_card15.tmx
+C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\FusionSpells\P5REssentials\CPK\umd0.cpk\commu\card\c_card16.tmx
+C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\FusionSpells\P5REssentials\CPK\umd0.cpk\commu\card\c_card17.tmx
+C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\FusionSpells\P5REssentials\CPK\umd0.cpk\commu\card\c_card_ura.tmx
 C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\FusionSpells\P5REssentials\CPK\umd0.cpk\mdl2\battle\cutin\mixraid\MRF_110\000.GMO
 C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\FusionSpells\P5REssentials\CPK\umd0.cpk\mdl2\battle\cutin\mixraid\MRF_11B\000.GMO
 C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\FusionSpells\P5REssentials\CPK\umd0.cpk\tex2\battle\cutin\mixraid\MRF_110\001\m_back.dds
@@ -86,35 +105,16 @@ C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\Smoke\FEmulator\
 C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\Smoke\FEmulator\PAK\battle\battle_pack2.bin\btleff.bin\TUKEKAE.BED
 C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\Title Screen\P5REssentials\CPK\umd0.cpk\title\title.bin
 C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\Preview.png
-C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\FusionSpells\P5REssentials\CPK\umd0.cpk\commu\card\c_card00.tmx
-C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\FusionSpells\P5REssentials\CPK\umd0.cpk\commu\card\c_card01.tmx
-C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\FusionSpells\P5REssentials\CPK\umd0.cpk\commu\card\c_card02.tmx
-C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\FusionSpells\P5REssentials\CPK\umd0.cpk\commu\card\c_card03.tmx
-C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\FusionSpells\P5REssentials\CPK\umd0.cpk\commu\card\c_card04.tmx
-C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\FusionSpells\P5REssentials\CPK\umd0.cpk\commu\card\c_card05.tmx
-C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\FusionSpells\P5REssentials\CPK\umd0.cpk\commu\card\c_card06.tmx
-C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\FusionSpells\P5REssentials\CPK\umd0.cpk\commu\card\c_card07.tmx
-C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\FusionSpells\P5REssentials\CPK\umd0.cpk\commu\card\c_card08.tmx
-C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\FusionSpells\P5REssentials\CPK\umd0.cpk\commu\card\c_card09.tmx
-C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\FusionSpells\P5REssentials\CPK\umd0.cpk\commu\card\c_card0a.tmx
-C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\FusionSpells\P5REssentials\CPK\umd0.cpk\commu\card\c_card0b.tmx
-C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\FusionSpells\P5REssentials\CPK\umd0.cpk\commu\card\c_card0c.tmx
-C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\FusionSpells\P5REssentials\CPK\umd0.cpk\commu\card\c_card0d.tmx
-C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\FusionSpells\P5REssentials\CPK\umd0.cpk\commu\card\c_card0e.tmx
-C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\FusionSpells\P5REssentials\CPK\umd0.cpk\commu\card\c_card0f.tmx
-C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\FusionSpells\P5REssentials\CPK\umd0.cpk\commu\card\c_card10.tmx
-C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\FusionSpells\P5REssentials\CPK\umd0.cpk\commu\card\c_card11.tmx
-C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\FusionSpells\P5REssentials\CPK\umd0.cpk\commu\card\c_card12.tmx
-C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\FusionSpells\P5REssentials\CPK\umd0.cpk\commu\card\c_card13.tmx
-C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\FusionSpells\P5REssentials\CPK\umd0.cpk\commu\card\c_card14.tmx
-C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\FusionSpells\P5REssentials\CPK\umd0.cpk\commu\card\c_card15.tmx
-C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\FusionSpells\P5REssentials\CPK\umd0.cpk\commu\card\c_card16.tmx
-C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\FusionSpells\P5REssentials\CPK\umd0.cpk\commu\card\c_card17.tmx
-C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\FusionSpells\P5REssentials\CPK\umd0.cpk\commu\card\c_card_ura.tmx
 C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\ModConfig.json
 C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\p3ppc.totalkotoneoverhaul.deps.json
 C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\p3ppc.totalkotoneoverhaul.dll
 C:\Users\airin\Downloads\Release\Mods\p3ppc.totalkotoneoverhaul\p3ppc.totalkotoneoverhaul.pdb
+C:\Github Repos\p3ppc.totalkotoneoverhaul\p3ppc.totalkotoneoverhaul\obj\Debug\p3ppc.totalkotoneoverhaul.csproj.AssemblyReference.cache
+C:\Github Repos\p3ppc.totalkotoneoverhaul\p3ppc.totalkotoneoverhaul\obj\Debug\p3ppc.totalkotoneoverhaul.GeneratedMSBuildEditorConfig.editorconfig
+C:\Github Repos\p3ppc.totalkotoneoverhaul\p3ppc.totalkotoneoverhaul\obj\Debug\p3ppc.totalkotoneoverhaul.AssemblyInfoInputs.cache
+C:\Github Repos\p3ppc.totalkotoneoverhaul\p3ppc.totalkotoneoverhaul\obj\Debug\p3ppc.totalkotoneoverhaul.AssemblyInfo.cs
+C:\Github Repos\p3ppc.totalkotoneoverhaul\p3ppc.totalkotoneoverhaul\obj\Debug\p3ppc.totalkotoneoverhaul.csproj.CoreCompileInputs.cache
+C:\Github Repos\p3ppc.totalkotoneoverhaul\p3ppc.totalkotoneoverhaul\obj\Debug\p3ppc.totalkotoneoverhaul.sourcelink.json
 C:\Github Repos\p3ppc.totalkotoneoverhaul\p3ppc.totalkotoneoverhaul\obj\Debug\p3ppc.to.74F3BF33.Up2Date
 C:\Github Repos\p3ppc.totalkotoneoverhaul\p3ppc.totalkotoneoverhaul\obj\Debug\p3ppc.totalkotoneoverhaul.dll
 C:\Github Repos\p3ppc.totalkotoneoverhaul\p3ppc.totalkotoneoverhaul\obj\Debug\refint\p3ppc.totalkotoneoverhaul.dll

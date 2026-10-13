@@ -1,4 +1,4 @@
-﻿/*
+/*
  * This file and other files in the `Template` folder are intended to be left unedited (if possible),
  * to make it easier to upgrade to newer versions of the template.
 */
@@ -28,6 +28,8 @@ namespace p3ppc.totalkotoneoverhaul.Template
         /// </summary>
         private Config _configuration = null!;
 
+        private Config _defaultConfiguration = null!;
+
         /// <summary>
         /// An interface to Reloaded's the function hooks/detours library.
         /// See: https://github.com/Reloaded-Project/Reloaded.Hooks
@@ -55,12 +57,10 @@ namespace p3ppc.totalkotoneoverhaul.Template
             _logger = (ILogger)_modLoader.GetLogger();
             _modLoader.GetController<IReloadedHooks>()?.TryGetTarget(out _hooks!);
 
-            // Your config file is in Config.json.
-            // Need a different name, format or more configurations? Modify the `Configurator`.
-            // If you do not want a config, remove Configuration folder and Config class.
             var configurator = new Configurator(_modLoader.GetModConfigDirectory(_modConfig.ModId));
-            _configuration = configurator.GetConfiguration<Config>(0);
-            _configuration.ConfigurationUpdated += OnConfigurationUpdated;
+            _defaultConfiguration = configurator.GetConfiguration<Config>(0);
+            _defaultConfiguration.ConfigurationUpdated += OnDefaultConfigurationUpdated;
+            LoadActiveTheme(false);
 
             // Please put your mod code in the class below,
             // use this class for only interfacing with mod loader.
@@ -75,16 +75,28 @@ namespace p3ppc.totalkotoneoverhaul.Template
             });
         }
 
-        private void OnConfigurationUpdated(IConfigurable obj)
+        private void LoadActiveTheme(bool notifyMod)
         {
-            /*
-                This is executed when the configuration file gets 
-                updated by the user at runtime.
-            */
+            var theme = _defaultConfiguration.ActiveTheme;
+            if (!Enum.IsDefined(typeof(ActiveThemePreset), theme))
+            {
+                _logger.WriteLine($"[Kotone UI Overhaul] Unknown theme {theme}; using Default Config.");
+                theme = ActiveThemePreset.DefaultConfig;
+            }
 
-            // Replace configuration with new.
-            _configuration = (Config)obj;
-            _mod.ConfigurationUpdated(_configuration);
+            _configuration = ThemePresets.Create(theme, _defaultConfiguration);
+            _logger.WriteLine($"[Kotone UI Overhaul] Active theme: {theme}.");
+
+            if (notifyMod)
+            {
+                _mod.ConfigurationUpdated(_configuration);
+            }
+        }
+
+        private void OnDefaultConfigurationUpdated(IUpdatableConfigurable updated)
+        {
+            _defaultConfiguration = (Config)updated;
+            LoadActiveTheme(true);
         }
 
         /* Mod loader actions. */

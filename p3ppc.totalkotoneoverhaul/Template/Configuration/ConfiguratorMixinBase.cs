@@ -1,4 +1,6 @@
-﻿using p3ppc.totalkotoneoverhaul.Configuration;
+using System;
+using System.IO;
+using p3ppc.totalkotoneoverhaul.Configuration;
 using Reloaded.Mod.Interfaces;
 
 namespace p3ppc.totalkotoneoverhaul.Template.Configuration
@@ -15,7 +17,7 @@ namespace p3ppc.totalkotoneoverhaul.Template.Configuration
         /// <param name="configFolder">Folder storing the configuration.</param>
         public virtual IUpdatableConfigurable[] MakeConfigurations(string configFolder)
         {
-            // You can add any Configurable here.
+            Directory.CreateDirectory(configFolder);
             return new IUpdatableConfigurable[]
             {
                 Configurable<Config>.FromFile(Path.Combine(configFolder, "Config.json"), "Default Config")
@@ -31,7 +33,7 @@ namespace p3ppc.totalkotoneoverhaul.Template.Configuration
             return false;
         }
 
-        #region Config Migration (Must implement if coming from old mod template with config in mod folder)
+        #region Config Migration
         /// <summary>
         /// Migrates from the old config location (usually mod folder) to the newer config location (separate folder).
         /// </summary>
@@ -39,10 +41,10 @@ namespace p3ppc.totalkotoneoverhaul.Template.Configuration
         /// <param name="newDirectory">New directory pointing to user config folder.</param>
         public virtual void Migrate(string oldDirectory, string newDirectory)
         {
-            // Uncomment to move files from older to newer config directory.
-            // TryMoveFile("Config.json");
 
 #pragma warning disable CS8321
+            // Uncomment to move files from older to newer config directory.
+            // TryMoveFile("Config.json");
             void TryMoveFile(string fileName)
             {
                 try { File.Move(Path.Combine(oldDirectory, fileName), Path.Combine(newDirectory, fileName)); }
@@ -51,5 +53,9 @@ namespace p3ppc.totalkotoneoverhaul.Template.Configuration
 #pragma warning restore CS8321
         }
         #endregion
+    }
+
+    public class ConfiguratorMixin : ConfiguratorMixinBase
+    {
     }
 }

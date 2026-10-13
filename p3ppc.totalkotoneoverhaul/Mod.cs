@@ -1,4 +1,4 @@
-﻿using Reloaded.Hooks.Definitions;
+using Reloaded.Hooks.Definitions;
 using IReloadedHooks = Reloaded.Hooks.ReloadedII.Interfaces.IReloadedHooks;
 using Reloaded.Hooks.Definitions.Enums;
 using Reloaded.Mod.Interfaces;
@@ -436,9 +436,9 @@ namespace p3ppc.totalkotoneoverhaul
                 GetColor(_configuration.FemcNormalSkillBoxBackground, "Normal Unselected Box Background", 0xFF, 0xC1, 0xDC),
                 GetColor(_configuration.FemcSelectedSkillBoxBackground, "Selected Active Box Background", 0x6B, 0x01, 0x0A),
                 GetColor(_configuration.FemcSecondaryPanelFrameAccent, "Secondary Panel Frame Accent", 0xFF, 0x75, 0x9A),
-                new RgbColor(0xFF, 0xFF, 0xFF), // Text: preserve vanilla.
+                GetColor(_configuration.FemcPrimaryLightText, "Primary Light Text", 0xFF, 0xFF, 0xFF),
                 GetColor(_configuration.FemcAttentionFilledMarkerHighlight, "Attention Filled Marker Highlight", 0xFF, 0xDE, 0x00),
-                new RgbColor(0xFD, 0xDA, 0xE9), // Text: preserve vanilla FeMC colour.
+                GetColor(_configuration.FemcPersonaNameText, "Persona Name Text", 0xFD, 0xDA, 0xE9),
                 GetColor(_configuration.FemcEquipmentStatDecreaseIndicator, "Equipment Stat Decrease Indicator", 0x77, 0xD1, 0xFF),
                 GetColor(_configuration.FemcSkillTransitionPersonaGaugeAccent, "Skill Transition Persona Gauge Accent", 0xCB, 0xFF, 0x9C),
                 GetColor(_configuration.FemcNewSkillBackground, "New Skill Background", 0x64, 0x90, 0x16),
@@ -493,7 +493,7 @@ namespace p3ppc.totalkotoneoverhaul
                 GetColor(_configuration.FemcBattleMenuSharedMidBlue, "Battle Menu Shared Mid Blue", 0x44, 0x86, 0xCD),
                 GetColor(_configuration.FemcBattleMenuMidGray, "Battle Menu Mid Gray", 0x6C, 0x6C, 0x6C),
                 GetColor(_configuration.FemcBattleHelpBoxBackground, "Battle Help Box Background", 0x31, 0x3F, 0x4D),
-                new RgbColor(0xDE, 0xDE, 0xE2), // Text: preserve vanilla.
+                GetColor(_configuration.FemcBattleDescriptionText, "Battle Description Text", 0xDE, 0xDE, 0xE2),
                 GetColor(_configuration.FemcBattleSubmenuLightAccent, "Battle Submenu Light Accent", 0xFA, 0xD2, 0xE6),
                 GetColor(_configuration.FemcBattleMenuBlueGrayAccent, "Battle Menu Blue Gray Accent", 0x9F, 0xB0, 0xC3),
                 GetColor(_configuration.FemcBattleSubmenuHeaderAccent, "Battle Submenu Header Icon Accent", 0x5F, 0x00, 0x45),
@@ -597,7 +597,7 @@ namespace p3ppc.totalkotoneoverhaul
             return new[]
             {
                 GetColor(_configuration.FemcDateTransitionAccent, "Date Transition Accent", 0xA9, 0x90, 0xFE),
-                new RgbColor(0xEA, 0xE4, 0xFF), // Text: preserve vanilla FeMC colour.
+                GetColor(_configuration.FemcDateTextColor, "Date HUD Text", 0xEA, 0xE4, 0xFF),
                 GetColor(_configuration.FemcDateMainAccent, "Date Main Accent", 0x74, 0x74, 0x74),
                 GetColor(_configuration.FemcDateNormalDayA, "Date Normal Day A", 0x62, 0x5C, 0x88),
                 GetColor(_configuration.FemcDateSelectedDayA, "Date Selected Day A", 0xFF, 0xFF, 0xFF),
@@ -620,6 +620,7 @@ namespace p3ppc.totalkotoneoverhaul
                 GetColor(_configuration.FemcFieldDateSecondaryLightAccent, "Field Date Secondary Light Accent", 0xFD, 0xE6, 0xEE),
                 GetColor(_configuration.FemcFieldDateDarkAccent, "Field Date Dark Accent", 0xA1, 0x28, 0x32),
                 GetColor(_configuration.FemcFieldDateNumberWeekdayTint, "Field Date Number / Weekday Tint", 0xA1, 0x28, 0x32),
+                GetColor(_configuration.FemcFieldDateSundayAccent, "Field Date Sunday Accent", 0xA1, 0x28, 0x32),
                 GetColor(_configuration.FemcFieldDateLightAccent, "Field Date Light Accent", 0xFF, 0xC1, 0xDC)
             };
         }
@@ -1082,7 +1083,7 @@ namespace p3ppc.totalkotoneoverhaul
                 return;
 
             var colors = GetConfiguredFieldDatePalette();
-            int[] femaleOffsets = { 0x04, 0x0C, 0x14, 0x1C, 0x2C };
+            int[] femaleOffsets = { 0x04, 0x0C, 0x14, 0x1C, 0x24, 0x2C };
 
             for (var i = 0; i < colors.Length; i++)
             {
@@ -1298,15 +1299,22 @@ namespace p3ppc.totalkotoneoverhaul
                 return;
 
             var socialLinkBustup = GetColor(_configuration.FemcSocialLinkBustupTint, "Social Link Bust up Tint", 0x6B, 0x01, 0x0A);
-            // Party names and skill labels are text. Their scanners stay registered for
-            // compatibility/debugging, but themes intentionally leave the original game
-            // immediates untouched so text contrast cannot be destroyed.
+            var partyName = GetColor(_configuration.FemcPartyPanelCharacterNameColor, "Party Character Name Text", 0x6B, 0x01, 0x0A);
+            var skillNormal = GetColor(_configuration.FemcCampSkillTextNormalColor, "Camp Skill Text Normal", 0x6B, 0x01, 0x0A);
+            var skillSelected = GetColor(_configuration.FemcCampSkillTextSelectedColor, "Camp Skill Text Selected", 0xFF, 0xC1, 0xDC);
+            var skillNew = GetColor(_configuration.FemcCampSkillTextNewColor, "Camp Skill Text New", 0xCB, 0xFF, 0x9C);
             var statusAccent = GetColor(_configuration.FemcCampStatusRendererAccent, "Status Panel Accent", 0xFF, 0x75, 0x9A);
             var partyStatus = GetColor(_configuration.FemcPartyPanelCharacterStatusAccent, "Party Panel Status Marker", 0xDE, 0x1F, 0x5E);
             var campPartyStatus = GetColor(_configuration.FemcCampPartyStatusMarkerAccent, "Camp Root Status Marker", 0xDE, 0x1F, 0x5E);
 
             WritePackedBgr0Immediate(_socialLinkBustupTintPatchA, socialLinkBustup, 1);
             WritePackedBgr0Immediate(_socialLinkBustupTintPatchB, socialLinkBustup, 1);
+
+            WritePackedBgr0Immediate(_partyPanelCharacterNamePatch, partyName, 1);
+            WritePackedBgr0Immediate(_skillTextNormalPatchA, skillNormal, 1);
+            WritePackedBgr0Immediate(_skillTextNormalPatchB, skillNormal, 1);
+            WritePackedBgr0Immediate(_skillTextSelectedPatch, skillSelected, 1);
+            WritePackedBgr0Immediate(_skillTextNewPatch, skillNew, 2);
 
             foreach (var patch in _statusAccentPatches)
                 memory.SafeWrite(patch + (nuint)1, new byte[] { statusAccent.R, statusAccent.B, statusAccent.G, 0xFF });
@@ -1422,6 +1430,8 @@ namespace p3ppc.totalkotoneoverhaul
             var personaPrimitive = GetColor(_configuration.FemcPersonaTransitionPrimitiveAccent, "Camp / Persona Transition Primitive Accent", 0x97, 0x00, 0x60);
             var dialoguePrompt = GetColor(_configuration.FemcDialoguePromptAccent, "Dialogue Prompt Accent", 0xF4, 0x58, 0x9E);
             var dialogueWindow = GetColor(_configuration.FemcDialogueWindowAccent, "Dialogue Choice Highlight", 0xEC, 0x44, 0x7F);
+            var dialogueChoiceText = GetColor(_configuration.FemcDialogueChoiceTextColor, "Dialogue Choice Text", 0xEC, 0x44, 0x7F);
+            var fieldNpcName = GetColor(_configuration.FemcFieldNpcNameColor, "Field NPC Name Text", 0x46, 0x1E, 0x32);
             var shuffleResult = GetColor(_configuration.FemcBattleShuffleResultAccent, "Shuffle Result Accent", 0xFF, 0xAD, 0x9B);
 
             if (_battleEfficacyAccentPatch != 0)
@@ -1461,8 +1471,13 @@ namespace p3ppc.totalkotoneoverhaul
                 memory.SafeWrite(_dialoguePromptPatch + (nuint)17, new byte[] { dialoguePrompt.B });
             }
 
+            if (_dialogueChoiceTextPatch != 0)
+                memory.SafeWrite(_dialogueChoiceTextPatch + (nuint)7, new byte[] { 0xFF, dialogueChoiceText.B, dialogueChoiceText.G, dialogueChoiceText.R });
+
             if (_dialogueWindowPatch != 0)
                 memory.SafeWrite(_dialogueWindowPatch + (nuint)2, new byte[] { 0x00, dialogueWindow.B, dialogueWindow.G, dialogueWindow.R });
+
+            WritePackedBgr0Immediate(_fieldNpcNamePatch, fieldNpcName, 1);
 
             if (_shuffleResultPatch != 0)
                 memory.SafeWrite(_shuffleResultPatch + (nuint)4, new byte[] { shuffleResult.R, shuffleResult.G, shuffleResult.B, 0xFF });

@@ -5,8 +5,49 @@ using Reloaded.Mod.Interfaces.Structs;
 
 namespace p3ppc.totalkotoneoverhaul.Configuration
 {
+    public enum ActiveThemePreset
+    {
+        [Display(Name = "Default Config")]
+        DefaultConfig = 0,
+        [Display(Name = "Persona 3 Reload FEMC Project")]
+        FemCProject = 1,
+        [Display(Name = "Restore Makoto Blue")]
+        RestoreMakotoBlue = 2,
+        [Display(Name = "Persona 4 Golden")]
+        Persona4Golden = 3,
+        [Display(Name = "Persona 5 Royal")]
+        Persona5Royal = 4,
+        [Display(Name = "Persona 2: Innocent Sin (PSP)")]
+        Persona2InnocentSinPSP = 5,
+        [Display(Name = "Persona 2: Eternal Punishment (PSP)")]
+        Persona2EternalPunishmentPSP = 6,
+        [Display(Name = "Persona 1 (PSP)")]
+        Persona1PSP = 7,
+        [Display(Name = "Persona 1 (PSX)")]
+        Persona1PSX = 8,
+        [Display(Name = "Orange")]
+        Orange = 9,
+        [Display(Name = "Yellow")]
+        Yellow = 10,
+        [Display(Name = "Purple")]
+        Purple = 11,
+        [Display(Name = "Lime Green")]
+        LimeGreen = 12,
+        [Display(Name = "Less Magenta (Soft Pink)")]
+        LessMagentaSoftPink = 13,
+        [Display(Name = "Persona 3 Reload (Makoto Blue)")]
+        Persona3ReloadMakotoBlue = 14,
+    }
+
     public class Config : Configurable<Config>
     {
+        [Display(Order = 0)]
+        [DisplayName("Active Theme (Requires Restart)")]
+        [Description("Choose a built-in UI color preset.")]
+        [Category("Theme Selection")]
+        [DefaultValue(ActiveThemePreset.DefaultConfig)]
+        public ActiveThemePreset ActiveTheme { get; set; } = ActiveThemePreset.DefaultConfig;
+
         /*
             User Properties:
                 - Please put all of your configurable properties here.
@@ -558,7 +599,7 @@ namespace p3ppc.totalkotoneoverhaul.Configuration
 
         [Display(Order = 76)]
         [DisplayName("Battle Description Text")]
-        [Description("Kept for old presets. This setting does not change the game.")]
+        [Description("Changes battle command help and description text.")]
         [Category("Experimental Battle Menu Tactics Colors")]
         [DefaultValue("#DEDEE2")]
         public string FemcBattleDescriptionText { get; set; } = "#DEDEE2";
@@ -852,28 +893,28 @@ namespace p3ppc.totalkotoneoverhaul.Configuration
 
         [Display(Order = 117)]
         [DisplayName("Party Panel Character Name")]
-        [Description("Kept for old presets. This setting does not change the game.")]
+        [Description("Changes party character name text in the Camp menu.")]
         [Category("Camp Command Menu Independent Hardcoded Copies")]
         [DefaultValue("#6B010A")]
         public string FemcPartyPanelCharacterNameColor { get; set; } = "#6B010A";
 
         [Display(Order = 118)]
         [DisplayName("Skill Text Normal")]
-        [Description("Kept for old presets. This setting does not change the game.")]
+        [Description("Changes unselected skill text in the Camp menu.")]
         [Category("Camp Command Menu Independent Hardcoded Copies")]
         [DefaultValue("#6B010A")]
         public string FemcCampSkillTextNormalColor { get; set; } = "#6B010A";
 
         [Display(Order = 119)]
         [DisplayName("Skill Text Selected")]
-        [Description("Kept for old presets. This setting does not change the game.")]
+        [Description("Changes selected skill text in the Camp menu.")]
         [Category("Camp Command Menu Independent Hardcoded Copies")]
         [DefaultValue("#FFC1DC")]
         public string FemcCampSkillTextSelectedColor { get; set; } = "#FFC1DC";
 
         [Display(Order = 120)]
         [DisplayName("Skill Text New")]
-        [Description("Kept for old presets. This setting does not change the game.")]
+        [Description("Changes the NEW skill text color in the Camp menu.")]
         [Category("Camp Command Menu Independent Hardcoded Copies")]
         [DefaultValue("#CBFF9C")]
         public string FemcCampSkillTextNewColor { get; set; } = "#CBFF9C";
@@ -929,7 +970,7 @@ namespace p3ppc.totalkotoneoverhaul.Configuration
 
         [Display(Order = 129)]
         [DisplayName("Primary Light Text Stat Text")]
-        [Description("Kept for old presets. This setting does not change the game.")]
+        [Description("Changes primary light Camp menu text.")]
         [Category("Camp Command Menu Shared Gender Palette")]
         [DefaultValue("#FFFFFF")]
         public string FemcPrimaryLightText { get; set; } = "#FFFFFF";
@@ -943,7 +984,7 @@ namespace p3ppc.totalkotoneoverhaul.Configuration
 
         [Display(Order = 131)]
         [DisplayName("Persona Name Text")]
-        [Description("Kept for old presets. This setting does not change the game.")]
+        [Description("Changes Persona name text in the Camp menu.")]
         [Category("Camp Command Menu Shared Gender Palette")]
         [DefaultValue("#FDDAE9")]
         public string FemcPersonaNameText { get; set; } = "#FDDAE9";
@@ -1098,14 +1139,14 @@ namespace p3ppc.totalkotoneoverhaul.Configuration
 
         [Display(Order = 222)]
         [DisplayName("Dialogue Choice Text Color")]
-        [Description("Kept for old presets. This setting does not change the game.")]
+        [Description("Changes the dialogue choice text tint.")]
         [Category("Dialogue UI Colors")]
         [DefaultValue("#EC447F")]
         public string FemcDialogueChoiceTextColor { get; set; } = "#EC447F";
 
         [Display(Order = 153)]
         [DisplayName("Field NPC Name Color")]
-        [Description("Kept for old presets. This setting does not change the game.")]
+        [Description("Changes the overworld NPC name text.")]
         [Category("Experimental Hardcoded Gender Colors")]
         [DefaultValue("#461E32")]
         public string FemcFieldNpcNameColor { get; set; } = "#461E32";
@@ -1182,7 +1223,7 @@ namespace p3ppc.totalkotoneoverhaul.Configuration
 
         [Display(Order = 164)]
         [DisplayName("Day Change Text")]
-        [Description("Kept for old presets. This setting does not change the game.")]
+        [Description("Changes the day-change calendar text.")]
         [Category("Experimental Day Change Calendar Colors")]
         [DefaultValue("#EAE4FF")]
         public string FemcDateTextColor { get; set; } = "#EAE4FF";
@@ -1572,14 +1613,12 @@ namespace p3ppc.totalkotoneoverhaul.Configuration
         [DefaultValue(false)]
         public bool ExperimentalColorLogging { get; set; } = false;
 
-    }
+        [Display(Order = 222)]
+        [DisplayName("Top-Right Date Sunday Accent")]
+        [Description("Changes the Sunday accent in the top-right date display.")]
+        [Category("Field Date HUD Colors")]
+        [DefaultValue("#A12832")]
+        public string FemcFieldDateSundayAccent { get; set; } = "#A12832";
 
-    /// <summary>
-    /// Allows you to override certain aspects of the configuration creation process (e.g. create multiple configurations).
-    /// Override elements in <see cref="ConfiguratorMixinBase"/> for finer control.
-    /// </summary>
-    public class ConfiguratorMixin : ConfiguratorMixinBase
-    {
-        // 
     }
 }
