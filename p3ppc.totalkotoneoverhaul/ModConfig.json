@@ -16,6 +16,10 @@
   "IsLibrary": false,
   "ReleaseMetadataFileName": "p3ppc.totalkotoneoverhaul.ReleaseMetadata.json",
   "PluginData": {
+    "GameBanana": {
+      "ItemType": "Mod",
+      "ItemId": 605406
+    },
     "GitHubDependencies": {
       "IdToConfigMap": {
         "p5rpc.modloader": {
@@ -123,5 +127,5 @@
   "SupportedAppId": [
     "p3p.exe"
   ],
-  "ProjectUrl": ""
+  "ProjectUrl": "https://gamebanana.com/mods/605406"
 }
